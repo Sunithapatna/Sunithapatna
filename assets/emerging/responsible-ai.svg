@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="28" viewBox="0 0 128 28" role="img" aria-label="Responsible AI">
+  <title>Responsible AI</title>
+  <rect x="0.5" y="0.5" width="127" height="27" rx="6" fill="#0B2E35" stroke="#2DD4BF"/>
+  <g transform="translate(10,5) scale(0.75)" color="#2DD4BF" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+  <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+  <path d="M7 21h10" />
+  <path d="M12 3v18" />
+  <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></g>
+  <text x="35" y="18.5" fill="#E6FFFB" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" textLength="83" lengthAdjust="spacingAndGlyphs">Responsible AI</text>
+</svg>

@@ -25,7 +25,7 @@ My work spans business applications, workflow automation and analytics in **gove
     <td width="50%" valign="top">
       <img src="assets/icons/power-platform.svg" width="40" height="40" alt=""/><br/>
       <strong>Power Platform &amp; Enterprise Applications</strong><br/>
-      <span>Canvas &amp; model-driven apps · Power Automate · Power Fx · Dataverse · SharePoint · Custom connectors &amp; REST APIs</span>
+      <span>Canvas &amp; model-driven apps · Power Automate · Power Fx · Dataverse · SharePoint · Human approval workflows · Custom connectors &amp; REST APIs</span>
     </td>
     <td width="50%" valign="top">
       <img src="assets/icons/business-intelligence.svg" width="40" height="40" alt=""/><br/>
@@ -42,7 +42,7 @@ My work spans business applications, workflow automation and analytics in **gove
     <td width="50%" valign="top">
       <img src="assets/icons/enterprise-ai.svg" width="40" height="40" alt=""/><br/>
       <strong>Enterprise AI &amp; Intelligent Automation</strong><br/>
-      <span>Workflow automation · Prompt engineering · GitHub Copilot · AI-assisted application development</span>
+      <span>Workflow automation · Human-in-the-loop business process automation · Prompt engineering · GitHub Copilot · AI-assisted application development</span>
     </td>
   </tr>
   <tr>
@@ -54,7 +54,7 @@ My work spans business applications, workflow automation and analytics in **gove
     <td width="50%" valign="top">
       <img src="assets/icons/business-analysis.svg" width="40" height="40" alt=""/><br/>
       <strong>Business Analysis &amp; Solution Architecture</strong><br/>
-      <span>Requirements elicitation · Process modelling · Functional &amp; technical specs · Solution design</span>
+      <span>Requirements elicitation · Process modelling · Functional &amp; technical specs · Solution design · Agile delivery</span>
     </td>
   </tr>
 </table>
@@ -85,6 +85,8 @@ Expanding my enterprise technology capabilities through hands-on learning and pr
   <img src="assets/emerging/m365-copilot.svg" height="28" alt="Microsoft 365 Copilot"/>
   <img src="assets/emerging/ai-agents.svg" height="28" alt="AI Agents and Agentic AI"/>
   <img src="assets/emerging/purview.svg" height="28" alt="Microsoft Purview"/>
+  <img src="assets/emerging/responsible-ai.svg" height="28" alt="Responsible AI"/>
+  <img src="assets/emerging/github-actions.svg" height="28" alt="GitHub Actions"/>
   <img src="assets/emerging/modern-data-platforms.svg" height="28" alt="Modern Data Platforms"/>
   <img src="assets/emerging/intelligent-automation.svg" height="28" alt="Intelligent Automation"/>
 </p>
