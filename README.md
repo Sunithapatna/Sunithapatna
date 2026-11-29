@@ -100,6 +100,12 @@ Expanding my enterprise technology capabilities through hands-on learning and pr
 - **Intelligent workflow automation:** automation and AI that assist people, with humans reviewing key decisions.
 - **Secure, maintainable solutions:** role-based access, no secrets in source control, documented and repeatable deployments.
 
+## Products I'm building
+
+**Verify by OnTech Consulting** &nbsp;·&nbsp; _Under active development_
+
+An immigration document verification application that helps immigration consultants compare completed applications against supporting documents and review a structured report of discrepancies before submission. It turns a slow, manual cross-check into a structured review, with the consultant making every decision.
+
 <!--
 ## Featured projects
 Add a project only once its repository is public and its deliverables are verified.
