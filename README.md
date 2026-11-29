@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sunitha-patna-97051634"><img src="assets/badges/linkedin.svg" height="28" alt="Connect on LinkedIn"/></a>&nbsp;
+  <a href="https://sunithapatna.github.io"><img src="assets/badges/website.svg" height="28" alt="Portfolio website"/></a>&nbsp;
   <img src="assets/badges/location.svg" height="28" alt="Ontario, Canada"/>
 </p>
 
@@ -86,7 +87,6 @@ Expanding my enterprise technology capabilities through hands-on learning and pr
   <img src="assets/emerging/ai-agents.svg" height="28" alt="AI Agents and Agentic AI"/>
   <img src="assets/emerging/purview.svg" height="28" alt="Microsoft Purview"/>
   <img src="assets/emerging/responsible-ai.svg" height="28" alt="Responsible AI"/>
-  <img src="assets/emerging/github-actions.svg" height="28" alt="GitHub Actions"/>
   <img src="assets/emerging/modern-data-platforms.svg" height="28" alt="Modern Data Platforms"/>
   <img src="assets/emerging/intelligent-automation.svg" height="28" alt="Intelligent Automation"/>
 </p>
@@ -106,10 +106,25 @@ Expanding my enterprise technology capabilities through hands-on learning and pr
 
 An immigration document verification application that helps immigration consultants compare completed applications against supporting documents and review a structured report of discrepancies before submission. It turns a slow, manual cross-check into a structured review, with the consultant making every decision.
 
-<!--
 ## Featured projects
-Add a project only once its repository is public and its deliverables are verified.
--->
+
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="https://sunithapatna.github.io/projects/automated-data-quality-framework/"><img src="assets/projects/dqf-dashboard.webp" width="100%" alt="Data quality dashboard showing a quality score of 93.8 and check results"/></a>
+    </td>
+    <td width="55%" valign="top">
+      <strong><a href="https://github.com/Sunithapatna/automated-data-quality-framework">Automated Data Quality &amp; Reconciliation Framework</a></strong><br/>
+      <span>Working solution · Python · SQL · DuckDB · GitHub Actions</span>
+      <p>Validation rules in YAML become SQL that reconciles a synthetic bank migration record by record, scores data quality and shows exactly which records failed and why. It detects all 10 injected defect types with exact counts, and a CI quality gate runs 32 automated tests on every push.</p>
+      <a href="https://sunithapatna.github.io/projects/automated-data-quality-framework/">Case study</a> · <a href="https://sunithapatna.github.io/automated-data-quality-framework/demo/">Live dashboard</a> · <a href="https://github.com/Sunithapatna/automated-data-quality-framework">Source code</a>
+    </td>
+  </tr>
+</table>
+
+<p><strong>Applied in portfolio projects</strong> (independent work, separate from employment experience):<br/>
+  <img src="assets/tech/github-actions.svg" height="28" alt="GitHub Actions CI"/>
+</p>
 
 <p><em>All portfolio projects are independently built with synthetic data. No employer code, client information or confidential material is used.</em></p>
 
