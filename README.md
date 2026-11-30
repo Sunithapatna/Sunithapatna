@@ -120,6 +120,17 @@ An immigration document verification application that helps immigration consulta
       <a href="https://sunithapatna.github.io/projects/automated-data-quality-framework/">Case study</a> · <a href="https://sunithapatna.github.io/automated-data-quality-framework/demo/">Live dashboard</a> · <a href="https://github.com/Sunithapatna/automated-data-quality-framework">Source code</a>
     </td>
   </tr>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="https://sunithapatna.github.io/projects/enterprise-project-portfolio-dashboard/"><img src="assets/projects/eppd-overview.webp" width="100%" alt="Power BI portfolio overview showing 27 active projects, CPI 0.98 and SPI 0.98"/></a>
+    </td>
+    <td width="55%" valign="top">
+      <strong><a href="https://github.com/Sunithapatna/enterprise-project-portfolio-dashboard">Enterprise Project Portfolio Management Dashboard</a></strong><br/>
+      <span>Working solution · Power BI · DAX · Power Query · GitHub Actions</span>
+      <p>A four-page Power BI report on a star schema with 32 DAX measures, covering portfolio health, earned value, budget, milestones, risks and staffing for 40 synthetic projects. Every card was checked in Power BI Desktop against an independent calculation, and the data passes a 22-check quality gate.</p>
+      <a href="https://sunithapatna.github.io/projects/enterprise-project-portfolio-dashboard/">Case study</a> · <a href="https://sunithapatna.github.io/enterprise-project-portfolio-dashboard/demo/">Interactive demo</a> · <a href="https://github.com/Sunithapatna/enterprise-project-portfolio-dashboard">Source and Power BI file</a>
+    </td>
+  </tr>
 </table>
 
 <p><strong>Applied in portfolio projects</strong> (independent work, separate from employment experience):<br/>
