@@ -104,7 +104,7 @@ Expanding my enterprise technology capabilities through hands-on learning and pr
 
 **Verify by OnTech Consulting** &nbsp;·&nbsp; _Under active development_
 
-An immigration document verification application that helps immigration consultants compare completed applications against supporting documents and review a structured report of discrepancies before submission. It turns a slow, manual cross-check into a structured review, with the consultant making every decision.
+Verify by OnTech Consulting is a proprietary immigration document verification application designed for Regulated Canadian Immigration Consultants (RCICs). It compares completed immigration applications against supporting documents and generates structured comparison reports highlighting discrepancies for consultant review before submission.
 
 ## Featured projects
 
@@ -116,7 +116,7 @@ An immigration document verification application that helps immigration consulta
     <td width="55%" valign="top">
       <strong><a href="https://github.com/Sunithapatna/automated-data-quality-framework">Automated Data Quality &amp; Reconciliation Framework</a></strong><br/>
       <span>Working solution · Python · SQL · DuckDB · GitHub Actions</span>
-      <p>Validation rules in YAML become SQL that reconciles a synthetic bank migration record by record, scores data quality and shows exactly which records failed and why. It detects all 10 injected defect types with exact counts, and a CI quality gate runs 32 automated tests on every push.</p>
+      <p>Validation rules in YAML become SQL that reconciles a synthetic bank migration record by record, scores data quality and shows exactly which records failed and why. It detects all 10 injected defect types with exact counts, and CI runs 46 automated tests and re-checks the published figures on every push.</p>
       <a href="https://sunithapatna.github.io/projects/automated-data-quality-framework/">Case study</a> · <a href="https://sunithapatna.github.io/automated-data-quality-framework/demo/">Live dashboard</a> · <a href="https://github.com/Sunithapatna/automated-data-quality-framework">Source code</a>
     </td>
   </tr>
